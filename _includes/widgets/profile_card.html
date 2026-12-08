@@ -1,0 +1,67 @@
+<!-- Profile Header -->
+<div class="row">
+    <div class="col">
+        <div class="card profile-card">
+            <div class="card-body profile-card-body">
+                <div class="profile-main">
+                    <div class="profile-photo-col">
+                        {% if site.data.profile.portrait_url %}
+                        <figure class="figure mb-0">
+                            <img
+                                src="{{ site.data.profile.portrait_url | relative_url }}" 
+                                class="figure-img img-fluid profile-portrait"
+                                alt="Portrait of {{ site.data.profile.primary_name }}"
+                                width="196" height="252"
+                            >
+                        </figure>
+                        {% endif %}
+                    </div>
+                    <div class="profile-copy-col">
+                        <div class="profile-identity">
+                            <h1 class="profile-name">{{ site.data.profile.primary_name }}</h1>
+                            {% if site.data.profile.positions and site.data.profile.positions.size > 0 %}
+                            <p class="profile-position">{{ site.data.profile.positions | map: 'name' | join: ' · ' }}</p>
+                            {% endif %}
+                        </div>
+                        {% if site.data.profile.bio %}
+                        <div class="text-profile-bio">
+                            {{ site.data.profile.bio }}
+                        </div>
+                        {% endif %}
+                        {% if site.data.profile.job_market %}
+                        <div class="profile-callout">
+                            {{ site.data.profile.job_market }}
+                        </div>
+                        {% endif %}
+                        <nav class="profile-socials" aria-label="Profile links">
+                            <a class="social-link-item email-link" href="mailto:{{ site.data.profile.email | encode_email }}" data-copy-email="{{ site.data.profile.email | escape }}" title="Click to copy {{ site.data.profile.email | escape }}"><i class="fa-regular fa-envelope" aria-hidden="true"></i><span>Email</span></a>
+                            {% if site.data.profile.gscholar %}
+                            <a class="social-link-item" target="_blank" rel="noopener" href="https://scholar.google.com/citations?user={{ site.data.profile.gscholar }}&hl=en"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Google Scholar</span></a>
+                            {% endif %}
+                            {% if site.data.profile.dblp %}
+                            <a class="social-link-item" target="_blank" rel="noopener" href="https://dblp.org/pid/{{ site.data.profile.dblp }}.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span>DBLP</span></a>
+                            {% endif %}
+                            {% if site.data.profile.orcid %}
+                            <a class="social-link-item" target="_blank" rel="noopener" href="https://orcid.org/{{ site.data.profile.orcid }}"><i class="fa-brands fa-orcid" aria-hidden="true"></i><span>ORCID</span></a>
+                            {% endif %}
+                            {% if site.data.profile.github %}
+                            <a class="social-link-item" target="_blank" rel="noopener" href="https://github.com/{{ site.data.profile.github }}"><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span></a>
+                            {% endif %}
+                            {% if site.data.profile.linkedin %}
+                            <a class="social-link-item" target="_blank" rel="noopener" href="https://www.linkedin.com/in/{{ site.data.profile.linkedin }}"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span>LinkedIn</span></a>
+                            {% endif %}
+                            {% if site.data.profile.csdn %}
+                            <a class="social-link-item" target="_blank" rel="noopener" href="https://blog.csdn.net/{{ site.data.profile.csdn }}"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i><span>CSDN</span></a>
+                            {% endif %}
+                        </nav>
+                    </div>
+                </div>
+                {% if site.data.profile.cv_link %}
+                    <a target="_blank" rel="noopener" href="{{ site.data.profile.cv_link }}" class="btn btn-outline-primary btn-sm mt-4">
+                        <i class="fas fa-file-alt"></i> Curriculum Vitae
+                    </a>
+                {% endif %}
+            </div>        
+        </div>
+    </div>
+</div>

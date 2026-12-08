@@ -1,0 +1,52 @@
+<!-- Talks -->
+<div class="row mb-4" id="talks-teaching">
+    <div class="col-12">
+        <div class="card open-section" id="talks">
+            <h2 class="section-card-header section-heading">Talks</h2>
+            <div class="section-card-body">
+                {% assign talks = site.data.profile.talks | sort: "date" | reverse %}
+                {% assign tutorial_talks = talks | where: "type", "tutorial" %}
+                {% assign invited_talks = talks | where_exp: "talk", "talk.type != 'tutorial'" %}
+                {% assign talk_groups = "Tutorials|Invited Talks" | split: "|" %}
+                {% for group_name in talk_groups %}
+                {% if group_name == "Tutorials" %}{% assign group_talks = tutorial_talks %}{% else %}{% assign group_talks = invited_talks %}{% endif %}
+                {% if group_talks.size > 0 %}
+                <h3 class="talk-group-title">{{ group_name }}</h3>
+                <ul class="talk-list">
+                    {% for talk in group_talks %}
+                    {% assign talk_date = talk.date | replace: '.', '-' | append: '-01' %}
+                    <li class="talk-entry">
+                        <time class="talk-date" datetime="{{ talk.date | replace: '.', '-' }}">{{ talk_date | date: '%b %Y' }}</time>
+                        <div class="talk-content">
+                            <div class="talk-title">{% if talk.url %}<a href="{{ talk.url }}" target="_blank" rel="noopener">{{ talk.title }}</a>{% else %}{{ talk.title }}{% endif %}</div>
+                            {% if talk.location or talk.attendees %}
+                            <div class="talk-meta">
+                                {% if talk.location %}<span class="talk-location">{{ talk.location }}</span>{% endif %}{% if talk.attendees %}<span class="talk-attendees">{{ talk.attendees }} attendees</span>{% endif %}
+                            </div>
+                            {% endif %}
+                        </div>
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Teaching -->
+<div class="row mb-4">
+    <div class="col-12">
+        <div class="card open-section" id="teaching">
+            <h2 class="section-card-header section-heading">Teaching</h2>
+            <div class="section-card-body">
+                <ul class="dated-list">
+                    {% for item in site.data.profile.teaching %}
+                    <li class="resume-list-entry"><span class="resume-date">{{ item.date }}</span><span>{% if item.role %}{{ item.role }}, {% endif %}{% if item.url %}<a class="career-affiliation" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.name }}</a>{% else %}{{ item.name }}{% endif %}</span></li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>

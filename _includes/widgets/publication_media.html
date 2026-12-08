@@ -1,0 +1,18 @@
+{% assign media_count = 0 %}
+{% for coverage_link in include.links %}
+    {% if coverage_link[1] contains 'https://mp.weixin.qq.com/' %}
+        {% assign media_count = media_count | plus: 1 %}
+    {% endif %}
+{% endfor %}
+{% if media_count > 0 %}
+<details class="publication-media-group">
+    <summary class="publication-chip publication-media-toggle"><i class="fa-regular fa-newspaper" aria-hidden="true"></i><span>{{ media_count }} media</span></summary>
+    <div class="publication-media-list">
+        {% for coverage_link in include.links %}
+            {% if coverage_link[1] contains 'https://mp.weixin.qq.com/' %}
+                <a class="publication-chip publication-media-chip" href="{{ coverage_link[1] | escape }}" target="_blank" rel="noopener">{{ coverage_link[0] | escape }}</a>
+            {% endif %}
+        {% endfor %}
+    </div>
+</details>
+{% endif %}

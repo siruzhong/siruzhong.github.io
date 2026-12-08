@@ -1,0 +1,63 @@
+---
+layout: default
+title : Publications
+navbar_title: Publications
+body_attr: >-
+  data-spy="scroll" data-target="#navbar-year" data-offset="100"
+---
+
+{% assign pubs_by_year = site.publications | sort: "date" | reverse | group_by_exp: "item", "item.date | date: '%Y'" %}
+{% assign refereed_count = 0 %}
+{% assign first_refereed_count = 0 %}
+{% assign equal_first_name = site.data.profile.primary_name | append: "*" %}
+{% for pub_item in site.publications %}
+    {% assign pub_venue = pub_item.pub | default: pub_item.pub_post | default: "" %}
+    {% assign pub_is_tutorial = false %}
+    {% if pub_item.pub_last contains 'Tutorial' %}{% assign pub_is_tutorial = true %}{% endif %}
+    {% if pub_venue != "" and pub_is_tutorial == false %}
+        {% unless pub_venue contains 'Preprint' or pub_venue contains 'Under Review' or pub_venue contains 'Technical Report' %}
+            {% assign refereed_count = refereed_count | plus: 1 %}
+            {% assign pub_first_author = pub_item.authors | first | remove: "*" | remove: "#" | strip %}
+            {% if pub_first_author == site.data.profile.primary_name or pub_item.authors contains equal_first_name %}
+                {% assign first_refereed_count = first_refereed_count | plus: 1 %}
+            {% endif %}
+        {% endunless %}
+    {% endif %}
+{% endfor %}
+
+<header class="page-intro">
+    <h1>Publications</h1>
+    <p class="publication-note">{{ refereed_count }} refereed papers ({{ first_refereed_count }} first/co-first) · * equal contribution</p>
+    <div class="publication-filters" role="group" aria-label="Filter publications">
+        <button type="button" class="publication-filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="publication-filter-btn" data-filter="refereed" aria-pressed="false">Refereed</button>
+        <button type="button" class="publication-filter-btn" data-filter="first" aria-pressed="false">First / Co-First</button>
+    </div>
+</header>
+
+<div class="row publications-layout">
+    <div class="col-12 col-lg-10">
+        {% for year in pubs_by_year %}
+        {% include ordered_publications.html publications=year.items %}
+        <section class="publication-year-group" data-year="{{ year.name }}">
+            <h2 class="publication-year" id="year-{{ year.name }}">{{ year.name }}</h2>
+            <div class="publication-list open-section my-0">
+                <ul class="research-papers">
+                {% for item in ordered_publications %}
+                    {% include widgets/publication_row.html item=item %}
+                {% endfor %}
+                </ul>
+            </div>
+        </section>
+        {% endfor %}
+    </div>
+
+    <div class="col-2 d-none d-lg-block">
+        <nav id="navbar-year" class="year-nav nav nav-pills flex-column sticky-top" aria-label="Publication years">
+            {% for year in pubs_by_year %}
+            <a class="nav-link d-block" data-year-link="{{ year.name }}" href="#year-{{ year.name }}">{{ year.name }}</a>
+            {% endfor %}
+        </nav>
+    </div>
+
+</div>

@@ -1,0 +1,69 @@
+{% assign item = include.item %}
+{% assign publication_heading = include.heading_level | default: "h3" %}
+<article class="publication-item">
+    <div class="publication-content">
+        <{{ publication_heading }} class="publication-title">
+            {% assign title_resource = item.links.Paper | default: item.links.Project | default: item.links.Site | default: item.links.Website | default: item.links.Code %}
+            {% if title_resource %}
+            <a href="{{ title_resource }}" target="_blank" rel="noopener">{{ item.title }}</a>
+            {% else %}{{ item.title }}{% endif %}
+        </{{ publication_heading }}>
+        {% include widgets/publication_authors.html authors=item.authors short_names=include.short_author_names %}
+        <div class="publication-meta">
+        {% assign venue_source = item.pub | default: item.pub_post %}
+        {% assign venue_parts = venue_source | split: " (" %}
+        {% assign venue_state = 'is-published' %}
+        {% if venue_source contains 'Technical Report' %}
+        {% assign venue_state = 'is-technical-report' %}
+        {% elsif venue_source contains 'Preprint' or venue_source contains 'Under Review' or venue_source == nil or venue_source == empty %}
+        {% assign venue_state = 'is-preprint' %}
+        {% endif %}
+        <p class="publication-venue {{ venue_state }}">
+            {% if venue_parts.size > 1 %}
+            {% assign venue_short = venue_parts | first %}
+            {% assign venue_suffix = venue_source | split: ")" | last | strip %}
+            {% assign venue_year = venue_suffix | split: "," | first | strip %}
+            <span class="publication-venue-tag" title="{{ venue_source | escape }}">{{ venue_short }} {{ venue_year }}</span>
+            {% elsif venue_source %}
+            <span class="publication-venue-tag">{{ venue_source | replace: ", ", " " }}</span>
+            {% endif %}
+            {{ item.pub_last }}
+            {% if item.venue_extra %}<span class="publication-venue-sep">/</span><span class="publication-venue-extra">{{ item.venue_extra }}</span>{% endif %}
+            {% if item.pub and item.pub_post %}<span class="publication-venue-details">{{ item.pub_post }}</span>{% endif %}
+        </p>
+        {% if item.award_rate.value %}<span class="publication-rate-badge"{% if item.award_rate.title %} title="{{ item.award_rate.title | escape }}"{% endif %}>{{ item.award_rate.value | escape }}</span>{% endif %}
+        {% if item.citations %}<span class="citation-badge" title="{{ item.citations }} citations">{{ item.citations }} citations</span>{% endif %}
+        {% if item.attendees %}<span class="talk-attendees">{{ item.attendees }} attendees</span>{% endif %}
+        {% if item.links.Code and item.links.Code != empty %}
+        <a class="publication-chip publication-code-link" target="_blank" rel="noopener" href="{{ item.links.Code }}" aria-label="Code for {{ item.title | escape }}">{% if item.links.Code contains 'github.com' %}<i class="fa-brands fa-github" aria-hidden="true"></i>{% else %}<i class="fa-solid fa-code" aria-hidden="true"></i>{% endif %}<span>Code</span></a>
+        {% endif %}
+        {% if item.links.Website and item.links.Website != empty and item.links.Website != title_resource %}
+        <a class="publication-chip publication-website-link" target="_blank" rel="noopener" href="{{ item.links.Website }}" aria-label="Website for {{ item.title | escape }}"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Website</span></a>
+        {% endif %}
+        {% assign resource_names = "Project|Site|Tutorial|Dataset|Demo|Video|Poster" | split: "|" %}
+        {% capture resource_links %}
+            {% for resource_name in resource_names %}
+            {% assign resource = item.links[resource_name] %}
+            {% if resource and resource != empty and resource != title_resource %}
+            {% if resource_name == 'Dataset' and resource == item.links.Code %}{% continue %}{% endif %}
+            <a class="publication-chip" target="_blank" rel="noopener" href="{{ resource }}"><span>{{ resource_name }}</span></a>
+            {% endif %}
+            {% endfor %}
+        {% endcapture %}
+        {% assign resource_links = resource_links | strip %}
+        {% if resource_links != empty and include.hide_links != true %}<div class="publication-links">{{ resource_links }}</div>{% endif %}
+        {% unless include.hide_links %}
+        {% assign bib_authors = "" %}
+        {% for bib_raw in item.authors %}
+            {% assign bib_key = bib_raw | remove: "*" | remove: "#" | strip %}
+            {% assign bib_info = site.data.authors[bib_key] %}
+            {% assign bib_full = bib_info.name | default: bib_key %}
+            {% if forloop.first %}{% assign bib_authors = bib_full %}{% else %}{% assign bib_authors = bib_authors | append: " and " | append: bib_full %}{% endif %}
+        {% endfor %}
+        <button type="button" class="publication-chip publication-bib-btn" data-bib-title="{{ item.title | escape }}" data-bib-authors="{{ bib_authors | escape }}" data-bib-venue="{{ venue_source | escape }}" data-bib-year="{{ item.date | date: '%Y' }}" data-bib-url="{{ title_resource | default: '' | escape }}" aria-label="Copy BibTeX for {{ item.title | escape }}"><i class="fa-solid fa-quote-right" aria-hidden="true"></i><span>BibTeX</span></button>
+        {% endunless %}
+        {% if item.note %}<p class="publication-note-line">{{ item.note }}</p>{% endif %}
+        {% unless include.hide_media %}{% include widgets/publication_media.html links=item.links %}{% endunless %}
+        </div>
+    </div>
+</article>

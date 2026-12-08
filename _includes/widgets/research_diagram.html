@@ -1,0 +1,305 @@
+<figure class="research-figure" aria-label="Research framework overview">
+    <div class="research-figure-wrap">
+        <svg class="research-figure-svg" viewBox="0 0 1236 488" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="research-fig-title">
+            <title id="research-fig-title">Machine learning for changing spatio-temporal streams: Represent, Adapt, Remember</title>
+            <defs>
+                <!-- Dimensional shadows -->
+                <filter id="hp-pillar-shadow" x="-8%" y="-6%" width="116%" height="118%">
+                    <feDropShadow dx="0" dy="7" stdDeviation="8.5" flood-color="#172D47" flood-opacity="0.085"/>
+                    <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#172D47" flood-opacity="0.045"/>
+                </filter>
+                <filter id="hp-input-shadow" x="-8%" y="-10%" width="116%" height="128%">
+                    <feDropShadow dx="0" dy="4.5" stdDeviation="6" flood-color="#172D47" flood-opacity="0.075"/>
+                    <feDropShadow dx="0" dy="1.5" stdDeviation="1.5" flood-color="#172D47" flood-opacity="0.04"/>
+                </filter>
+                <filter id="hp-mini-shadow" x="-12%" y="-12%" width="124%" height="132%">
+                    <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#172D47" flood-opacity="0.105"/>
+                </filter>
+                <filter id="hp-badge-shadow" x="-20%" y="-20%" width="140%" height="145%">
+                    <feDropShadow dx="0" dy="2.5" stdDeviation="3" flood-color="#172D47" flood-opacity="0.13"/>
+                </filter>
+
+                <!-- Card & stage gradients -->
+                <linearGradient id="hp-card-surface" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="100%" stop-color="#F7FAFE"/>
+                </linearGradient>
+                <linearGradient id="hp-input-surface" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="100%" stop-color="#F6F9FD"/>
+                </linearGradient>
+                <linearGradient id="hp-stage-navy" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#F0F5FC"/>
+                    <stop offset="100%" stop-color="#F8FBFF"/>
+                </linearGradient>
+                <linearGradient id="hp-stage-crimson" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#FCF3F3"/>
+                    <stop offset="100%" stop-color="#FFF9F9"/>
+                </linearGradient>
+                <linearGradient id="hp-stage-indigo" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#F4F2FC"/>
+                    <stop offset="100%" stop-color="#FAF9FF"/>
+                </linearGradient>
+
+                <!-- Illustration fills -->
+                <linearGradient id="hp-wave-area" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#284F73" stop-opacity="0.22"/>
+                    <stop offset="100%" stop-color="#284F73" stop-opacity="0.01"/>
+                </linearGradient>
+                <linearGradient id="hp-dist-source" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#607794" stop-opacity="0.24"/>
+                    <stop offset="100%" stop-color="#607794" stop-opacity="0.04"/>
+                </linearGradient>
+                <linearGradient id="hp-dist-target" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#B42332" stop-opacity="0.24"/>
+                    <stop offset="100%" stop-color="#B42332" stop-opacity="0.04"/>
+                </linearGradient>
+                <linearGradient id="hp-plane-top" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#E4EEF9" stop-opacity="0.92"/>
+                    <stop offset="100%" stop-color="#D0E0F4" stop-opacity="0.82"/>
+                </linearGradient>
+                <linearGradient id="hp-plane-bot" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#EDF2F8" stop-opacity="0.88"/>
+                    <stop offset="100%" stop-color="#DCE6F2" stop-opacity="0.72"/>
+                </linearGradient>
+                <linearGradient id="hp-frame-front" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#FFFFFF"/>
+                    <stop offset="100%" stop-color="#E7EFFA"/>
+                </linearGradient>
+                <linearGradient id="hp-slot-1" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#CFD6E4"/>
+                    <stop offset="100%" stop-color="#B7C2D4"/>
+                </linearGradient>
+                <linearGradient id="hp-slot-2" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#8B9EB8"/>
+                    <stop offset="100%" stop-color="#6E84A3"/>
+                </linearGradient>
+                <linearGradient id="hp-slot-3" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#7C6BBF"/>
+                    <stop offset="100%" stop-color="#5B4B9E"/>
+                </linearGradient>
+                <linearGradient id="hp-slot-4" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#355C94"/>
+                    <stop offset="100%" stop-color="#203E6B"/>
+                </linearGradient>
+                <linearGradient id="hp-slot-5" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#B9AEE6"/>
+                    <stop offset="100%" stop-color="#9A8BD4"/>
+                </linearGradient>
+                <linearGradient id="hp-verify-grad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#289464"/>
+                    <stop offset="100%" stop-color="#1B6E49"/>
+                </linearGradient>
+
+                <clipPath id="hp-clip-c1"><rect x="354" y="10" width="268" height="456" rx="18"/></clipPath>
+                <clipPath id="hp-clip-c2"><rect x="656" y="10" width="268" height="456" rx="18"/></clipPath>
+                <clipPath id="hp-clip-c3"><rect x="958" y="10" width="268" height="456" rx="18"/></clipPath>
+            </defs>
+
+            <!-- Left Column: Stream Inputs -->
+            <g class="fig-inputs">
+                <text x="14" y="26" class="fig-eyebrow">STREAM INPUTS</text>
+                <text x="166" y="26" class="fig-eyebrow-math">(X<tspan dy="3" font-size="12">t</tspan><tspan dy="-3">, G</tspan><tspan dy="3" font-size="12">t</tspan><tspan dy="-3">)</tspan></text>
+
+                <!-- Input 1: Time Series -->
+                <g transform="translate(12, 42)">
+                    <rect x="2" y="5" width="288" height="126" rx="15" fill="#DCE5F1"/>
+                    <rect x="0" y="0" width="292" height="126" rx="15" fill="url(#hp-input-surface)" stroke="#D4DFEC" stroke-width="1.3" filter="url(#hp-input-shadow)"/>
+                    <rect x="0" y="23" width="4.5" height="80" rx="2.2" fill="#284F73"/>
+                    <g transform="translate(16, 21)">
+                        <rect x="0" y="0" width="84" height="84" rx="12" fill="#F1F6FC" stroke="#E0E9F4" stroke-width="1"/>
+                        <line x1="10" y1="26" x2="74" y2="26" stroke="#DCE5F0" stroke-width="0.9" stroke-dasharray="2 2"/>
+                        <line x1="10" y1="46" x2="74" y2="46" stroke="#DCE5F0" stroke-width="0.9" stroke-dasharray="2 2"/>
+                        <line x1="10" y1="64" x2="74" y2="64" stroke="#DCE5F0" stroke-width="0.9"/>
+                        <path d="M 10 52 C 20 34, 30 34, 40 48 C 50 62, 60 30, 74 38" fill="none" stroke="#9EB4D1" stroke-width="1.8" stroke-linecap="round"/>
+                        <path d="M 10 48 C 20 18, 28 18, 38 46 C 48 68, 58 24, 74 34 L 74 64 L 10 64 Z" fill="url(#hp-wave-area)"/>
+                        <path d="M 10 48 C 20 18, 28 18, 38 46 C 48 68, 58 24, 74 34" fill="none" stroke="#284F73" stroke-width="2.6" stroke-linecap="round"/>
+                        <circle cx="24" cy="25" r="3.4" fill="#FFFFFF" stroke="#284F73" stroke-width="2.1"/>
+                        <circle cx="62" cy="30" r="3.4" fill="#284F73"/>
+                    </g>
+                    <text x="115" y="56" class="fig-input-title">Time Series</text>
+                    <text x="115" y="85" class="fig-input-dim">&#8477;<tspan dy="-6" font-size="12.5">T&#215;D</tspan></text>
+                </g>
+
+                <!-- Input 2: Spatio-Temporal -->
+                <g transform="translate(12, 188)">
+                    <rect x="2" y="5" width="288" height="126" rx="15" fill="#DCE5F1"/>
+                    <rect x="0" y="0" width="292" height="126" rx="15" fill="url(#hp-input-surface)" stroke="#D4DFEC" stroke-width="1.3" filter="url(#hp-input-shadow)"/>
+                    <rect x="0" y="23" width="4.5" height="80" rx="2.2" fill="#284F73"/>
+                    <g transform="translate(16, 21)">
+                        <rect x="0" y="0" width="84" height="84" rx="12" fill="#F1F6FC" stroke="#E0E9F4" stroke-width="1"/>
+                        <polygon points="42,42 74,56 42,72 10,56" fill="url(#hp-plane-bot)" stroke="#B0C2DA" stroke-width="1.1"/>
+                        <line x1="28" y1="29" x2="28" y2="54" stroke="#859BB8" stroke-width="1.1" stroke-dasharray="2 2"/>
+                        <line x1="56" y1="29" x2="56" y2="54" stroke="#859BB8" stroke-width="1.1" stroke-dasharray="2 2"/>
+                        <line x1="42" y1="39" x2="42" y2="63" stroke="#859BB8" stroke-width="1.1" stroke-dasharray="2 2"/>
+                        <circle cx="28" cy="54" r="2.7" fill="#8FA5C2"/>
+                        <circle cx="56" cy="54" r="2.7" fill="#8FA5C2"/>
+                        <circle cx="42" cy="63" r="2.7" fill="#8FA5C2"/>
+                        <polygon points="42,14 74,28 42,44 10,28" fill="url(#hp-plane-top)" stroke="#284F73" stroke-width="1.2"/>
+                        <line x1="28" y1="29" x2="56" y2="29" stroke="#284F73" stroke-width="1.5"/>
+                        <line x1="28" y1="29" x2="42" y2="38" stroke="#284F73" stroke-width="1.5"/>
+                        <line x1="56" y1="29" x2="42" y2="38" stroke="#284F73" stroke-width="1.5"/>
+                        <line x1="42" y1="21" x2="28" y2="29" stroke="#284F73" stroke-width="1.3"/>
+                        <line x1="42" y1="21" x2="56" y2="29" stroke="#284F73" stroke-width="1.3"/>
+                        <circle cx="42" cy="21" r="3.4" fill="#FFFFFF" stroke="#284F73" stroke-width="1.9"/>
+                        <circle cx="28" cy="29" r="3.4" fill="#284F73"/>
+                        <circle cx="56" cy="29" r="3.4" fill="#2B7A78"/>
+                        <circle cx="42" cy="38" r="3.6" fill="#5B4B9E"/>
+                    </g>
+                    <text x="115" y="56" class="fig-input-title">Spatio-Temporal</text>
+                    <text x="115" y="85" class="fig-input-dim">&#8477;<tspan dy="-6" font-size="12.5">T&#215;N&#215;D</tspan></text>
+                </g>
+
+                <!-- Input 3: Visual Streams -->
+                <g transform="translate(12, 334)">
+                    <rect x="2" y="5" width="288" height="126" rx="15" fill="#DCE5F1"/>
+                    <rect x="0" y="0" width="292" height="126" rx="15" fill="url(#hp-input-surface)" stroke="#D4DFEC" stroke-width="1.3" filter="url(#hp-input-shadow)"/>
+                    <rect x="0" y="23" width="4.5" height="80" rx="2.2" fill="#284F73"/>
+                    <g transform="translate(16, 21)">
+                        <rect x="0" y="0" width="84" height="84" rx="12" fill="#F1F6FC" stroke="#E0E9F4" stroke-width="1"/>
+                        <rect x="11" y="15" width="44" height="33" rx="5" fill="#DCE6F3" stroke="#9DB3CE" stroke-width="1.3"/>
+                        <rect x="19" y="24" width="44" height="33" rx="5" fill="#EAF1FA" stroke="#6E89AC" stroke-width="1.4"/>
+                        <rect x="27" y="33" width="46" height="35" rx="6" fill="url(#hp-frame-front)" stroke="#284F73" stroke-width="2" filter="url(#hp-mini-shadow)"/>
+                        <polygon points="46,43 58,50.5 46,58" fill="#284F73"/>
+                        <circle cx="35" cy="41" r="2.2" fill="#B42332"/>
+                    </g>
+                    <text x="115" y="56" class="fig-input-title">Visual Streams</text>
+                    <text x="115" y="85" class="fig-input-dim">&#8477;<tspan dy="-6" font-size="12.5">T&#215;H&#215;W&#215;3</tspan></text>
+                </g>
+            </g>
+
+            <!-- Merge Flow Connector -->
+            <g class="fig-connector">
+                <path d="M 306 105 L 320 105 Q 326 105 326 111 L 326 391 Q 326 397 320 397 L 306 397" fill="none" stroke="#8CA1BA" stroke-width="2" stroke-linecap="round"/>
+                <line x1="306" y1="251" x2="326" y2="251" stroke="#8CA1BA" stroke-width="2" stroke-linecap="round"/>
+                <line x1="326" y1="251" x2="346" y2="251" stroke="#284F73" stroke-width="2.4" stroke-linecap="round"/>
+                <polygon points="350,251 340,244.5 340,257.5" fill="#284F73"/>
+            </g>
+
+            <!-- Pillar I: Represent -->
+            <a class="fig-stage" href="#research-representation">
+                <rect x="356" y="16" width="264" height="456" rx="18" fill="#D2DFEE"/>
+                <rect class="fig-stage-bg" x="354" y="10" width="268" height="456" rx="18" fill="url(#hp-card-surface)" stroke="#D1DDEB" stroke-width="1.3" filter="url(#hp-pillar-shadow)"/>
+                <rect x="354" y="10" width="268" height="7" fill="#284F73" clip-path="url(#hp-clip-c1)"/>
+
+                <rect x="370" y="30" width="236" height="190" rx="13" fill="url(#hp-stage-navy)" stroke="#E0E9F5" stroke-width="1"/>
+                <g transform="translate(374, 36)">
+                    <path d="M 10 88 C 18 68, 25 68, 33 88 C 41 108, 48 68, 56 88 C 61 100, 65 92, 69 88" fill="none" stroke="#6B82A0" stroke-width="2.8" stroke-linecap="round"/>
+                    <path d="M 72 88 C 84 88, 86 48, 102 48" fill="none" stroke="#284F73" stroke-width="2.2" stroke-linecap="round"/>
+                    <polygon points="106,48 98,43.5 98,52.5" fill="#284F73"/>
+                    <path d="M 72 88 C 84 88, 86 128, 102 128" fill="none" stroke="#284F73" stroke-width="2.2" stroke-linecap="round"/>
+                    <polygon points="106,128 98,123.5 98,132.5" fill="#284F73"/>
+
+                    <g transform="translate(110, 14)">
+                        <rect x="1" y="3" width="108" height="68" rx="11" fill="#C9D8EC"/>
+                        <rect x="0" y="0" width="108" height="68" rx="11" fill="#FFFFFF" stroke="#C5D5EA" stroke-width="1.2" filter="url(#hp-mini-shadow)"/>
+                        <path d="M 12 42 C 24 14, 38 14, 52 38 C 66 60, 82 14, 96 34 L 96 56 L 12 56 Z" fill="url(#hp-wave-area)"/>
+                        <path d="M 12 42 C 24 14, 38 14, 52 38 C 66 60, 82 14, 96 34" fill="none" stroke="#284F73" stroke-width="2.7" stroke-linecap="round"/>
+                        <circle cx="32" cy="21" r="3" fill="#FFFFFF" stroke="#284F73" stroke-width="2"/>
+                        <circle cx="84" cy="24" r="3" fill="#284F73"/>
+                    </g>
+
+                    <g transform="translate(110, 96)">
+                        <rect x="1" y="3" width="108" height="68" rx="11" fill="#C9D8EC"/>
+                        <rect x="0" y="0" width="108" height="68" rx="11" fill="#FFFFFF" stroke="#C5D5EA" stroke-width="1.2" filter="url(#hp-mini-shadow)"/>
+                        <rect x="12" y="18" width="22" height="32" rx="5" fill="url(#hp-slot-4)"/>
+                        <rect x="40" y="18" width="22" height="32" rx="5" fill="url(#hp-slot-2)"/>
+                        <rect x="68" y="18" width="22" height="32" rx="5" fill="url(#hp-slot-3)"/>
+                        <circle cx="98" cy="24" r="3.2" fill="#284F73" opacity="0.55"/>
+                        <circle cx="98" cy="35" r="3.2" fill="#5B4B9E" opacity="0.55"/>
+                        <circle cx="98" cy="46" r="3.2" fill="#2B7A78" opacity="0.55"/>
+                    </g>
+                </g>
+
+                <rect x="446" y="240" width="84" height="25" rx="12.5" fill="#E9F0FA"/>
+                <text x="488" y="257" text-anchor="middle" class="fig-part-pill" fill="#284F73">PART I</text>
+                <text x="488" y="302" text-anchor="middle" class="fig-stage-title">Represent</text>
+                <text x="488" y="343" text-anchor="middle" class="fig-stage-q" fill="#284F73">What transfers</text>
+                <text x="488" y="368" text-anchor="middle" class="fig-stage-q" fill="#284F73">across domains?</text>
+                <line x1="430" y1="390" x2="546" y2="390" stroke="#DFE8F2" stroke-width="1.3"/>
+                <text x="488" y="417" text-anchor="middle" class="fig-stage-sub">Factorized dynamics &amp;</text>
+                <text x="488" y="440" text-anchor="middle" class="fig-stage-sub">multimodal priors</text>
+            </a>
+
+            <!-- Arrow I -> II -->
+            <g transform="translate(639, 238)">
+                <circle cx="0" cy="0" r="14" fill="#FFFFFF" stroke="#D2DFEE" stroke-width="1.3" filter="url(#hp-badge-shadow)"/>
+                <path d="M -3.5 -5.5 L 3.5 0 L -3.5 5.5" fill="none" stroke="#284F73" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+
+            <!-- Pillar II: Adapt -->
+            <a class="fig-stage" href="#research-adaptation">
+                <rect x="658" y="16" width="264" height="456" rx="18" fill="#E8D4D4"/>
+                <rect class="fig-stage-bg" x="656" y="10" width="268" height="456" rx="18" fill="url(#hp-card-surface)" stroke="#DFD5D8" stroke-width="1.3" filter="url(#hp-pillar-shadow)"/>
+                <rect x="656" y="10" width="268" height="7" fill="#B42332" clip-path="url(#hp-clip-c2)"/>
+
+                <rect x="672" y="30" width="236" height="190" rx="13" fill="url(#hp-stage-crimson)" stroke="#F2E2E2" stroke-width="1"/>
+                <g transform="translate(676, 36)">
+                    <line x1="12" y1="154" x2="216" y2="154" stroke="#D4C7C9" stroke-width="1.6" stroke-linecap="round"/>
+                    <path d="M 16 154 C 38 154, 52 62, 80 62 C 108 62, 122 154, 144 154 Z" fill="url(#hp-dist-source)"/>
+                    <path d="M 16 154 C 38 154, 52 62, 80 62 C 108 62, 122 154, 144 154" fill="none" stroke="#6E829B" stroke-width="2.4" stroke-dasharray="5 4" stroke-linecap="round"/>
+                    <path d="M 84 154 C 108 154, 124 44, 154 44 C 184 44, 198 154, 214 154 Z" fill="url(#hp-dist-target)"/>
+                    <path d="M 84 154 C 108 154, 124 44, 154 44 C 184 44, 198 154, 214 154" fill="none" stroke="#B42332" stroke-width="2.9" stroke-linecap="round"/>
+                    <circle cx="192" cy="126" r="2.6" fill="#B42332" opacity="0.55"/>
+                    <circle cx="204" cy="139" r="2.4" fill="#B42332" opacity="0.45"/>
+                    <circle cx="182" cy="112" r="2.2" fill="#B42332" opacity="0.4"/>
+                    <path d="M 85 52 C 104 20, 130 18, 148 34" fill="none" stroke="#284F73" stroke-width="2.8" stroke-linecap="round"/>
+                    <path d="M 140 35 L 150 36 L 147 26" fill="none" stroke="#284F73" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="80" cy="62" r="5" fill="#FFFFFF" stroke="#6E829B" stroke-width="2.5" filter="url(#hp-badge-shadow)"/>
+                    <circle cx="154" cy="44" r="5.5" fill="#B42332" stroke="#FFFFFF" stroke-width="2" filter="url(#hp-badge-shadow)"/>
+                </g>
+
+                <rect x="748" y="240" width="84" height="25" rx="12.5" fill="#FBEBEB"/>
+                <text x="790" y="257" text-anchor="middle" class="fig-part-pill" fill="#B42332">PART II</text>
+                <text x="790" y="302" text-anchor="middle" class="fig-stage-title">Adapt</text>
+                <text x="790" y="343" text-anchor="middle" class="fig-stage-q" fill="#B42332">How to stay reliable</text>
+                <text x="790" y="368" text-anchor="middle" class="fig-stage-q" fill="#B42332">under shift?</text>
+                <line x1="732" y1="390" x2="848" y2="390" stroke="#EBDCDC" stroke-width="1.3"/>
+                <text x="790" y="417" text-anchor="middle" class="fig-stage-sub">Deployment noise &amp;</text>
+                <text x="790" y="440" text-anchor="middle" class="fig-stage-sub">cross-region drift</text>
+            </a>
+
+            <!-- Arrow II -> III -->
+            <g transform="translate(941, 238)">
+                <circle cx="0" cy="0" r="14" fill="#FFFFFF" stroke="#D2DFEE" stroke-width="1.3" filter="url(#hp-badge-shadow)"/>
+                <path d="M -3.5 -5.5 L 3.5 0 L -3.5 5.5" fill="none" stroke="#284F73" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+
+            <!-- Pillar III: Remember -->
+            <a class="fig-stage" href="#research-memory">
+                <rect x="960" y="16" width="264" height="456" rx="18" fill="#DBD7ED"/>
+                <rect class="fig-stage-bg" x="958" y="10" width="268" height="456" rx="18" fill="url(#hp-card-surface)" stroke="#D9D5EA" stroke-width="1.3" filter="url(#hp-pillar-shadow)"/>
+                <rect x="958" y="10" width="268" height="7" fill="#5B4B9E" clip-path="url(#hp-clip-c3)"/>
+
+                <rect x="974" y="30" width="236" height="190" rx="13" fill="url(#hp-stage-indigo)" stroke="#E5E1F5" stroke-width="1"/>
+                <g transform="translate(976, 36)">
+                    <path d="M 136 58 C 136 22, 42 22, 30 56" fill="none" stroke="#5B4B9E" stroke-width="2.7" stroke-linecap="round"/>
+                    <path d="M 24 49 L 29.5 58 L 38 52" fill="none" stroke="#5B4B9E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <rect x="10" y="68" width="146" height="68" rx="14" fill="#FFFFFF" stroke="#B7ACD9" stroke-width="1.8" stroke-dasharray="5 3.5" filter="url(#hp-mini-shadow)"/>
+                    <rect x="20" y="80" width="20" height="44" rx="5.5" fill="url(#hp-slot-1)"/>
+                    <rect x="46" y="80" width="20" height="44" rx="5.5" fill="url(#hp-slot-2)"/>
+                    <rect x="72" y="80" width="20" height="44" rx="5.5" fill="url(#hp-slot-3)"/>
+                    <rect x="98" y="80" width="20" height="44" rx="5.5" fill="url(#hp-slot-4)"/>
+                    <rect x="124" y="80" width="20" height="44" rx="5.5" fill="url(#hp-slot-5)"/>
+                    <rect x="23" y="83" width="14" height="4" rx="2" fill="#FFFFFF" opacity="0.35"/>
+                    <rect x="49" y="83" width="14" height="4" rx="2" fill="#FFFFFF" opacity="0.3"/>
+                    <rect x="75" y="83" width="14" height="4" rx="2" fill="#FFFFFF" opacity="0.3"/>
+                    <rect x="101" y="83" width="14" height="4" rx="2" fill="#FFFFFF" opacity="0.3"/>
+                    <rect x="127" y="83" width="14" height="4" rx="2" fill="#FFFFFF" opacity="0.35"/>
+                    <line x1="156" y1="102" x2="177" y2="102" stroke="#284F73" stroke-width="2.3"/>
+                    <circle cx="196" cy="102" r="20" fill="url(#hp-verify-grad)" stroke="#FFFFFF" stroke-width="2.5" filter="url(#hp-badge-shadow)"/>
+                    <path d="M 187.5 102.5 L 193.5 108.5 L 205.5 95.5" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </g>
+
+                <rect x="1050" y="240" width="84" height="25" rx="12.5" fill="#F0EDFA"/>
+                <text x="1092" y="257" text-anchor="middle" class="fig-part-pill" fill="#5B4B9E">PART III</text>
+                <text x="1092" y="302" text-anchor="middle" class="fig-stage-title">Remember</text>
+                <text x="1092" y="343" text-anchor="middle" class="fig-stage-q" fill="#5B4B9E">What to retain,</text>
+                <text x="1092" y="368" text-anchor="middle" class="fig-stage-q" fill="#5B4B9E">and what holds?</text>
+                <line x1="1034" y1="390" x2="1150" y2="390" stroke="#E3DFF2" stroke-width="1.3"/>
+                <text x="1092" y="417" text-anchor="middle" class="fig-stage-sub">Bounded, verifiable</text>
+                <text x="1092" y="440" text-anchor="middle" class="fig-stage-sub">long-term memory</text>
+            </a>
+        </svg>
+    </div>
+</figure>
