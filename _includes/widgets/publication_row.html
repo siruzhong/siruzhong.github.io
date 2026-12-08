@@ -1,0 +1,18 @@
+{%- assign row_venue = include.item.pub | default: include.item.pub_post | default: "" -%}
+{%- assign row_is_tutorial = false -%}
+{%- if include.item.pub_last contains 'Tutorial' -%}{%- assign row_is_tutorial = true -%}{%- endif -%}
+{%- assign row_is_refereed = false -%}
+{%- if row_venue != "" and row_is_tutorial == false -%}
+    {%- unless row_venue contains 'Preprint' or row_venue contains 'Under Review' or row_venue contains 'Technical Report' -%}
+        {%- assign row_is_refereed = true -%}
+    {%- endunless -%}
+{%- endif -%}
+{%- assign row_first_author = include.item.authors | first | remove: "*" | remove: "#" | strip -%}
+{%- assign row_equal_first = site.data.profile.primary_name | append: "*" -%}
+{%- assign row_is_first = false -%}
+{%- if row_first_author == site.data.profile.primary_name or include.item.authors contains row_equal_first -%}
+    {%- assign row_is_first = true -%}
+{%- endif -%}
+<li class="research-list-entry" data-refereed="{{ row_is_refereed }}" data-first-author="{{ row_is_first }}">
+    {% include widgets/publication_item.html item=include.item heading_level=include.heading_level hide_links=include.hide_links hide_media=include.hide_media short_author_names=true %}
+</li>

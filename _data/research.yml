@@ -1,0 +1,38 @@
+# Homepage research overview. The three thrusts follow one storyline:
+# represent temporal dynamics -> stay reliable under shift -> remember what matters from the past.
+# The (i)/(ii)/(iii) questions in the intro map to thrusts I/II/III below.
+# Each thrust lists selected first-author and co-first-author papers in that area, rendered in the
+# order given here (accepted work first, then preprints). The complete list lives on /publications.html.
+intro: >-
+  My work asks three questions: (i) how to represent transferable temporal and spatial dynamics, (ii) how to stay reliable when streams shift, and (iii) what to retain and verify over long horizons.
+
+modules:
+  - id: representation
+    title: Representing Dynamics
+    subtitle: Spatio-Temporal Foundation Models & Multimodal Learning
+    publications:
+      - path: _publications/2025/FactoST.md
+      - path: _publications/2025/TimeVLM.md
+      - path: _publications/2025/MM4ST.md
+      - path: _publications/2026/FactoST.md
+      - path: _publications/2026/OmniAir.md
+      - path: _publications/2026/LiveHouse-TS.md
+
+  - id: adaptation
+    title: Adapting to Shift
+    subtitle: Robust Learning under Noise and Non-Stationarity
+    publications:
+      - path: _publications/2026/DropoutTS.md
+      - path: _publications/2024/UrbanCross.md
+      - path: _publications/2026/CapacityMod.md
+      - path: _publications/2026/DPRNet.md
+
+  - id: memory
+    title: Remembering over Time
+    subtitle: Long-Horizon Memory for Temporal & Visual Streams
+    publications:
+      - path: _publications/2026/TS-Memory.md
+      - path: _publications/2026/PREM.md
+      - path: _publications/2026/RevisitQA.md
+      - path: _publications/2026/CivicBench.md
+      - path: _publications/2026/BetaMem.md

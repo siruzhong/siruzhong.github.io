@@ -1,0 +1,15 @@
+pages:
+- name: Home
+  url: /
+- name: Research
+  url: /#research
+- name: Publications
+  url: /publications.html
+- name: Service
+  url: /#service
+- name: Talks
+  url: /#talks
+- name: Teaching
+  url: /#teaching
+- name: Awards
+  url: /#awards

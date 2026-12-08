@@ -1,0 +1,32 @@
+{% assign research = site.data.research %}
+{% assign numerals = "I|II|III|IV|V|VI" | split: "|" %}
+<section class="publication-list open-section research-publications" id="research" aria-labelledby="research-title">
+    <header class="publication-card-header section-heading" id="research-overview">
+        <h2 class="section-heading-title" id="research-title">Research</h2>
+        <span class="research-header-meta">
+            <span class="publication-note">* equal contribution</span>
+            <a class="research-full-list" href="{{ '/publications.html' | relative_url }}">Full publication list</a>
+        </span>
+    </header>
+
+    {% if research.intro %}<p class="research-intro">{{ research.intro }}</p>{% endif %}
+    {% include widgets/research_diagram.html %}
+
+    {% for module in research.modules %}
+    <section class="research-module" id="research-{{ module.id }}" aria-labelledby="research-{{ module.id }}-title">
+        <header class="research-module-header">
+            <h3 id="research-{{ module.id }}-title"><span class="research-module-index" aria-hidden="true">{{ numerals[forloop.index0] }}</span>{{ module.title }}</h3>
+            {% if module.subtitle %}<span class="research-module-subtitle">{{ module.subtitle }}</span>{% endif %}
+        </header>
+        <ul class="research-papers">
+            {% for entry in module.publications %}
+            {% assign publication = include.publications | where: "path", entry.path | first %}
+            {% if publication %}
+            {% include widgets/publication_row.html item=publication heading_level="h4" hide_links=true hide_media=true %}
+            {% endif %}
+            {% endfor %}
+        </ul>
+    </section>
+    {% endfor %}
+
+</section>

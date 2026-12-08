@@ -1,0 +1,9 @@
+homepage:
+  show_experience: true
+  show_news: true
+  show_publications: true
+  show_talks_teaching: true
+  show_awards: true
+
+footer_text: >-
+  Copyright © %year% <a href="https://github.com/siruzhong" target="_blank">Siru Zhong</a>. All Rights Reserved.

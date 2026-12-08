@@ -1,0 +1,187 @@
+primary_name: "Siru Zhong"
+secondary_name: ""
+navbar_name: "Siru Zhong"
+
+positions:
+  - name: 'Ph.D. Candidate · HKUST (GZ) & HKUST CSE · Visiting @ Tsinghua'
+
+email: "szhong691@connect.hkust-gz.edu.cn"
+# cv_link: link-to-your-cv-file
+gscholar: 3KMb5mUAAAAJ
+sscholar: Siru-Zhong/2262444705
+github: siruzhong
+# zhihu: zhongsiru
+# csdn: qq_45173404
+# twitter: your_twitter_id
+# wechat_qrcode: /assets/images/etc/wechat.jpg
+# wechat_prompt: >-
+#   Please tell me your <strong>name</strong> and <strong>affiliation</strong> (current or past) when adding my wechat. Thanks!
+linkedin: siruzhong
+orcid: 0009-0001-4465-8686
+# researchgate: Siru_Zhong
+dblp: 359/5794
+
+bio: >-
+  <p>
+    I am a Ph.D. candidate in the <a href="https://dsa.hkust-gz.edu.cn/" target="_blank">Data Science and Analytics (DSA) Thrust</a> at <a href="https://www.hkust-gz.edu.cn/" target="_blank">HKUST (Guangzhou)</a>, affiliated with the <a href="https://www.cse.ust.hk/" target="_blank">Department of Computer Science and Engineering (CSE)</a> at <a href="https://hkust.edu.hk/" target="_blank">HKUST</a>, advised by <a href="https://yuxuanliang.com/" target="_blank">Prof. Yuxuan Liang</a> and <a href="https://scholar.google.com/citations?user=-oTraZ4AAAAJ" target="_blank">Prof. James T. Kwok</a>. I am also a visiting Ph.D. student in the <a href="https://www.thuhpgc.net/" target="_blank">HPGC Research Group</a> at <a href="https://www.tsinghua.edu.cn/" target="_blank">Tsinghua University</a>, hosted by <a href="https://www.thuhpgc.net/author/haohuan-fu/" target="_blank">Prof. Haohuan Fu</a>.
+  </p>
+
+  <p>
+    My research focuses on machine learning for changing spatio-temporal streams, spanning time series, spatio-temporal signals, and visual streams. Beyond academia, I have worked at <a href="https://www.tencent.com/" target="_blank" rel="noopener">Tencent</a>, <a href="https://www.xpeng.com/" target="_blank" rel="noopener">XPENG</a>, <a href="https://www.huawei.com/" target="_blank" rel="noopener">Huawei</a>, the <a href="https://www.nsccsz.cn/" target="_blank" rel="noopener">National Supercomputing Center</a>, and <a class="no-break" href="https://betainf.com/" target="_blank" rel="noopener">Beta Infinity</a>.
+  </p>
+
+job_market: >-
+  <strong>On the 2027–2028 job market</strong> for faculty &amp; research scientist roles. Feel free to reach out.
+portrait_url: /assets/images/photos/portrait.jpg
+education:
+- name: The Hong Kong University of Science and Technology (Guangzhou)
+  short_name: HKUST (Guangzhou)
+  logo: /assets/images/badges/HKUST_GZ.png
+  position: Ph.D. Candidate, Data Science and Analytics Thrust
+  date: 2025.02 - Present
+  url: https://dsa.hkust-gz.edu.cn/
+- name: The Hong Kong University of Science and Technology
+  short_name: HKUST
+  logo: /assets/images/badges/HKUST_GZ.png
+  position: Visiting Ph.D. Student, Department of Computer Science and Engineering
+  date: 2027.02 - 2027.08
+  url: https://www.cse.ust.hk/
+- name: Tsinghua University
+  logo: /assets/images/badges/THU.png
+  position: Visiting Ph.D. Student, HPGC Research Group
+  date: 2026.02 - 2027.01
+  url: https://www.thuhpgc.net/
+- name: The Hong Kong University of Science and Technology (Guangzhou)
+  short_name: HKUST (Guangzhou)
+  logo: /assets/images/badges/HKUST_GZ.png
+  position: M.Phil., Data Science and Analytics Thrust
+  date: 2023.08 - 2025.01
+  url: https://dsa.hkust-gz.edu.cn/
+- name: Hefei University of Technology
+  logo: /assets/images/badges/HFUT.png
+  position: B.E., School of Computer and Information
+  date: 2018.09 - 2022.06
+  url: https://ci.hfut.edu.cn/
+
+experience:
+  - name: Beta Infinity
+    logo: /assets/images/badges/beta_infinity.png
+    logo_mark_only: true
+    dept: Embodied Foundation Model Lab
+    position: Research Intern
+    date: 2026.06 - Present
+    url: https://betainf.com/
+  - name: National Supercomputing Center in Shenzhen
+    short_name: National Supercomputing Center
+    logo: /assets/images/badges/nscc.png
+    dept: HPC Department
+    position: Visiting Researcher
+    date: 2026.02 - 2026.06
+    url: https://www.nsccsz.cn/
+  - name: Huawei Technologies
+    dept: 2012 Laboratories
+    logo: /assets/images/badges/Huawei.png
+    position: Research Intern
+    date: 2025.02 - 2025.12
+    url: https://www.huawei.com/
+  - name: XPENG Motors
+    dept: Autonomous Driving Center
+    logo: /assets/images/badges/Xpeng.png
+    position: Research Intern
+    date: 2024.05 - 2024.11
+    url: https://www.xpeng.com/
+  - name: Tencent Technology
+    short_name: Tencent
+    dept: PCG Tech Center
+    logo: /assets/images/badges/Tencent.png
+    position: Software Engineer
+    role_note: "(prev. Intern, Summer 2021)"
+    date: 2022.06 - 2023.05
+    url: https://www.tencent.com/
+
+awards:
+- name: DSA Excellent Research Award (Junior Student Track), HKUST (GZ)
+  date: 2026
+- name: DSA Excellent Research Award (Runner-Up Prize), HKUST (GZ)
+  date: 2025
+- name: Red Bird Fully Funded Scholarship, HKUST (GZ)
+  date: 2023–2025
+- name: Best Project Award (1st/15), Data Science Computing, HKUST (GZ)
+  date: 2023
+- name: Outstanding Student (Top 10%), Red Bird Summer Camp, HKUST (GZ)
+  date: 2023
+- name: Outstanding Graduation Thesis Award (Top 2%), HFUT
+  date: 2022
+- name: Silver Award (2nd/12) in Code World Program & Outstanding New Employee (8th/100), Tencent
+  date: 2022
+
+service:
+  - role: Reviewer
+    details: "NeurIPS 2026; ICML 2027; ICLR 2025, 2026, 2027; KDD 2026, 2027; WWW 2027; ACML 2026; ACM MM 2025; FMTS @ NeurIPS 2026; IEEE TPAMI; ACM Computing Surveys (CSUR); Neurocomputing; IJITDM"
+  - role: PC Member
+    details: "WSDM 2027; ACM MM 2026; AAAI 2026, 2027; IJCAI 2027; PAKDD 2026, 2027; MILETS @ KDD 2026"
+  - role: Tutorial Speaker
+    details: >-
+      <a href="https://2026.ieeeicme.org/tutorials/#1766933793356-40725ae5-4860" target="_blank" rel="noopener noreferrer">MM4ST @ ICME 2026</a>;
+      <a href="https://aaai.org/conference/aaai/aaai-26/tutorial-and-lab-list/#th11" target="_blank" rel="noopener noreferrer">MM4TS @ AAAI 2026</a>;
+      <a href="https://mm4st.netlify.app/" target="_blank" rel="noopener noreferrer">MM4ST @ ACM MM 2025</a>
+  - role: Web Chair
+    details: >-
+      <a href="https://www.citymind.top/urgent-2027/" target="_blank" rel="noopener noreferrer">URGENT @ ICDE 2027</a>;
+      <a href="https://webst2026.netlify.app/" target="_blank" rel="noopener noreferrer">WebST @ WWW 2026</a>;
+      <a href="https://doi.org/10.1145/3701716.3717374" target="_blank" rel="noopener noreferrer">WebST @ WWW 2025</a>;
+      <a href="https://urbcomp25.netlify.app/" target="_blank" rel="noopener noreferrer">UrbComp @ KDD 2025</a>
+
+teaching:
+  - role: Teaching Assistant
+    name: DSAA 6000O Table Representation Learning
+    date: Spring 2026
+    url: https://w5.hkust-gz.edu.cn/wcq/cgi-bin/2530/subject/DSAA#DSAA6000O
+  - role: Teaching Assistant
+    name: PLED 5001 Communicating Research in English
+    date: Spring 2025
+    url: https://w5.hkust-gz.edu.cn/wcq/cgi-bin/2530/subject/PLED
+  - role: Teaching Assistant
+    name: PDEV 6800 Introduction to Teaching and Learning in Higher Education
+    date: Fall 2024
+    url: https://w5.hkust-gz.edu.cn/wcq/cgi-bin/2530/subject/PDEV
+
+talks:
+  - title: "Prefix-Steered Recurrent Memory for Long-Video Understanding"
+    location: Greater Bay Area Graduate Research Forum 2026, The Chinese University of Hong Kong, Shenzhen
+    url: https://gs.cuhk.edu.cn/node/385
+    date: "2026.10"
+  - title: "Multimodal Learning for Spatio-Temporal Data Mining in the Era of Foundation Models"
+    type: tutorial
+    location: ICME 2026, Bangkok
+    url: https://2026.ieeeicme.org/tutorials/#1766933793356-40725ae5-4860
+    date: "2026.07"
+  - title: "Learning across Space and Time: Multimodal Perception, Cross-Domain Generalization, and Robust Adaptation"
+    location: "6th Young Scholars Forum, School of Computer Science and Engineering, Central South University, Changsha"
+    url: https://cse.csu.edu.cn/info/1039/11410.htm
+    date: "2026.07"
+  - title: "DropoutTS: Sample-Adaptive Dropout for Robust Time Series Forecasting"
+    location: AI TIME × ICML 2026, Online
+    url: https://mp.weixin.qq.com/s/CcHXC3sFP2dYbhLT8CpMHA?scene=1
+    date: "2026.06"
+  - title: "Learning across Space and Time: Multimodal Integration, Foundation Models, and Dynamic Networks"
+    location: "Tsinghua Shenzhen International Graduate School, Shenzhen"
+    date: "2026.03"
+  - title: "Multi-modal TS Analysis: Methods, Datasets, and Applications"
+    type: tutorial
+    location: AAAI 2026, Singapore
+    url: https://aaai.org/conference/aaai/aaai-26/tutorial-and-lab-list/#th11
+    date: "2026.03"
+  - title: "Multimodal Learning for Spatio-Temporal Data Mining"
+    type: tutorial
+    location: ACM MM 2025, Dublin
+    url: https://mm4st.netlify.app/
+    date: "2025.12"
+  - title: "Learning to Factorize Spatio-Temporal Foundation Models"
+    location: AI TIME × ICML 2025, Online
+    url: https://mp.weixin.qq.com/s/Ck_rc15EoW1txUJWHJevmg?scene=1
+    date: "2025.11"
+  - title: "Learning to Factorize Spatio-Temporal Foundation Models"
+    location: "NeurIPS 2025 Symposium, SUSTech, Shenzhen"
+    url: https://mp.weixin.qq.com/s/oLMspQh74LyB5TqcU9KqmQ
+    date: "2025.11"

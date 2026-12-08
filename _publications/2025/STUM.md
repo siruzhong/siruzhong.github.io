@@ -1,0 +1,21 @@
+---
+title: "Cross Space and Time: A Spatio-Temporal Unitized Model for Traffic Flow Forecasting"
+date: 2025-08-20 00:00:00 +0800
+selected: false
+pinned: false
+pub: "IEEE TITS (IEEE Transactions on Intelligent Transportation Systems) 2025"
+# pub_pre:        "Submitted to "
+# pub_post:       'Preprint, 2025'
+# pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
+
+authors:
+  - Weilin Ruan
+  - Wenzhuo Wang
+  - Siru Zhong
+  - Wei Chen
+  - Li Liu
+  - Yuxuan Liang
+links:
+  Paper: https://arxiv.org/pdf/2411.09251
+  Code: https://github.com/RWLinno/STUM
+---

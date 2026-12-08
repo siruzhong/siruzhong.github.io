@@ -1,0 +1,45 @@
+<div class="experience-section">
+    <div class="card career-card service-card open-section">
+        <div class="section-card-body">
+            <section class="career-section resume-section" aria-labelledby="education-heading">
+                <h2 class="section-subheading career-section-title section-heading" id="education-heading">Education</h2>
+                <ul class="experience-list education-list">
+                    {% for item in site.data.profile.education %}
+                    <li class="career-entry">
+                        <span class="career-date">{% include widgets/career_date.html value=item.date %}</span>
+                        {% assign degree_parts = item.position | replace: 'PhD', 'Ph.D.' | replace: 'MPhil', 'M.Phil.' | replace: 'BE,', 'B.E.,' | split: ', ' %}
+                        <p class="career-description">
+                            <span class="career-role">{{ degree_parts | first }}</span>{% for part in degree_parts offset:1 %}, {{ part }}{% endfor %}, {% if item.logo %}<img class="career-logo{% if item.logo_mark_only %} career-logo-mark{% endif %}" src="{{ item.logo | relative_url }}" alt="" loading="lazy">{% endif %}{% if item.url %}<a class="career-affiliation" href="{{ item.url }}" title="{{ item.name }}" target="_blank" rel="noopener noreferrer">{{ item.short_name | default: item.name }}</a>{% else %}{{ item.short_name | default: item.name }}{% endif %}{% if item.dept %}, {{ item.dept }}{% endif %}
+                        </p>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </section>
+            <section class="career-section resume-section" aria-labelledby="experience-heading">
+                <h2 class="section-subheading career-section-title section-heading" id="experience-heading">Research &amp; Industry Experience</h2>
+                <ul class="experience-list industry-list">
+                    {% for item in site.data.profile.experience %}
+                    <li class="career-entry">
+                        <span class="career-date">{% include widgets/career_date.html value=item.date %}</span>
+                        {% assign role_parts = item.position | split: ' · ' %}
+                        <p class="career-description">
+                            <span class="career-role">{{ role_parts | first }}</span>{% if item.role_note %} <span class="career-role-note">{{ item.role_note }}</span>{% endif %}{% if item.dept %}, {{ item.dept }}{% endif %}, {% if item.logo %}<img class="career-logo{% if item.logo_mark_only %} career-logo-mark{% endif %}" src="{{ item.logo | relative_url }}" alt="" loading="lazy">{% endif %}{% if item.url %}<a class="career-affiliation" href="{{ item.url }}"{% if item.short_name %} title="{{ item.name }}"{% endif %} target="_blank" rel="noopener noreferrer">{{ item.short_name | default: item.name }}</a>{% else %}{{ item.short_name | default: item.name }}{% endif %}{% if role_parts.size > 1 %}<span class="career-topic"> · {{ role_parts | last }}</span>{% endif %}
+                        </p>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </section>
+            <section class="activity-section resume-section" aria-labelledby="service">
+                <h2 class="section-subheading section-heading" id="service">Service</h2>
+                <dl class="service-list">
+                    {% for item in site.data.profile.service %}
+                    <div class="service-entry">
+                        <dt>{{ item.role }}</dt>
+                        <dd>{{ item.details }}</dd>
+                    </div>
+                    {% endfor %}
+                </dl>
+            </section>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,21 @@
+---
+title: "Navigating Spatio-Temporal Heterogeneity: A Graph Transformer Approach for Traffic Forecasting"
+date: 2024-08-12 00:01:00 +0800
+selected: false
+# pub: "MM"
+# pub_pre:        "Submitted to "
+pub_post: "Preprint, 2024"
+
+
+authors:
+  - Jianxiang Zhou
+  - Erdong Liu
+  - Wei Chen
+  - Siru Zhong
+  - Yuxuan Liang
+
+links:
+  Code: https://github.com/jasonz5/STGormer
+  Paper: https://arxiv.org/abs/2408.10822
+  # Stars: https://img.shields.io/github/stars/jasonz5/STGormer?style=social
+---

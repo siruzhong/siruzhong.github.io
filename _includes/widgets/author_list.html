@@ -1,0 +1,55 @@
+{%- assign authors = include.authors -%}
+
+{%- for _key in authors -%}
+    {%- assign last_char = _key | slice: -1, 1%}
+    {%- if last_char == "*" -%}
+        {%- assign key = _key | split: "*" | first -%}
+        {%- assign mark = "*" -%}
+    {%- elsif last_char == "#" -%}
+        {%- assign key = _key | split: "#" | first -%}
+        {%- assign mark = '<sup>#</sup>' -%}
+    {%- else -%}
+        {%- assign key = _key -%}
+        {%- assign mark = "" -%}
+    {%- endif -%}
+
+    {%- assign info = site.data.authors[key] -%}
+
+    {%- if info['name'] -%}
+        {%- assign name = info['name'] -%}
+    {%- else -%}
+        {%- assign name = key -%}
+    {%- endif -%}
+
+    {%- comment -%}short_names: "Siru Zhong" -> "Zhong S", "Raymond Chi-Wing Wong" -> "Wong RCW".{%- endcomment -%}
+    {%- if include.short_names -%}
+        {%- assign name_parts = name | split: " " -%}
+        {%- if name_parts.size > 1 -%}
+            {%- assign initials = "" -%}
+            {%- for name_part in name_parts -%}
+                {%- if forloop.last -%}{%- break -%}{%- endif -%}
+                {%- assign name_pieces = name_part | split: "-" -%}
+                {%- for name_piece in name_pieces -%}
+                    {%- assign initial = name_piece | slice: 0 | upcase -%}
+                    {%- assign initials = initials | append: initial -%}
+                {%- endfor -%}
+            {%- endfor -%}
+            {%- assign name = name_parts | last | append: " " | append: initials -%}
+        {%- endif -%}
+    {%- endif -%}
+
+    {%- if info['bold'] == true -%}
+        {%- assign display_name = name | append: mark | prepend: "<strong>" | append: "</strong>" -%}
+    {%- else -%}
+        {%- assign display_name = name | append: mark -%}
+    {%- endif -%}
+    
+    {%- if info['url'] -%}
+        <a class="text-body" target="_blank" href="{{ info['url'] }}">{{ display_name }}</a>{%- if forloop.index < authors.size -%}, {% endif -%}
+    {%- else -%}
+        <span class="text-body">
+            {{ display_name }}{%- if forloop.index < authors.size -%}, {% endif -%}
+        </span>
+    {%- endif -%}
+
+{%- endfor -%}
