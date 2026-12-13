@@ -126,16 +126,6 @@ b, strong { font-weight: var(--weight-semibold); }
     font-size: var(--meta-text-size);
     line-height: 1.55;
 }
-.profile-callout::before {
-    content: "";
-    display: inline-block;
-    width: 6px;
-    height: 6px;
-    margin-right: 0.52rem;
-    border-radius: 50%;
-    background: var(--accent);
-    vertical-align: 0.14em;
-}
 .profile-callout strong { color: var(--accent-dark); font-weight: var(--weight-semibold); }
 .profile-callout a { color: var(--accent); font-weight: var(--weight-medium); text-underline-offset: 3px; }
 .profile-callout a:hover { text-decoration: underline; }
