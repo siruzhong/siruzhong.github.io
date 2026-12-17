@@ -1,7 +1,9 @@
 ---
 title: "Compensation-Aware KV Selection for Long-Context LLM Inference"
-date: 2026-09-22 00:00:00 +0800
-pub: "Preprint, 2026"
+date: 2027-04-26 00:01:00 +0800
+selected: false
+pinned: false
+pub: "ICLR (International Conference on Learning Representations) 2027, San Francisco, USA"
 
 authors:
   - Zhen Huang

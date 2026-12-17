@@ -1,10 +1,10 @@
 ---
 title: "PREM: Prefix-Steered Recurrent Memory for Long-Video Understanding"
-date: 2026-09-20 00:00:00 +0800
+date: 2027-04-26 00:00:00 +0800
 selected: true
 pinned: true
 order: 1
-pub: "Preprint, 2026"
+pub: "ICLR (International Conference on Learning Representations) 2027, San Francisco, USA"
 
 authors:
   - Siru Zhong

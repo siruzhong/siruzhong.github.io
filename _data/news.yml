@@ -1,4 +1,12 @@
 # Each link key must appear verbatim in its title; the news template links that text.
+- title: "Four papers (PREM, DPRNet, TS-CorM, and CompKV) were accepted to ICLR 2027."
+  date: 2026-12-17 00:00:00 -0400
+  links:
+    PREM: https://arxiv.org/abs/2609.23601
+    DPRNet: https://arxiv.org/abs/2605.06310
+    TS-CorM: https://openreview.net/forum?id=mrISpV3Pax
+    CompKV: https://arxiv.org/pdf/2609.26300
+
 - title: "Gave an invited talk at the Greater Bay Area Graduate Research Forum, CUHK (SZ)."
   date: 2026-10-31 00:00:00 -0400
   links:

@@ -1,11 +1,11 @@
 ---
 title: "Perceive, Route and Modulate: Dynamic Pattern Recalibration for Time Series Forecasting"
-date: 2026-05-07 00:00:00 +0800
+date: 2027-04-26 00:00:00 +0800
 selected: true
 pinned: false
-# pub:            ""
+pub: "ICLR (International Conference on Learning Representations) 2027, San Francisco, USA"
 # pub_pre:        "Submitted to "
-pub_post: "Preprint, 2026"
+# pub_post: "Preprint, 2026"
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
 
 authors:
