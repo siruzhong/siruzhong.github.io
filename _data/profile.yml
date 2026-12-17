@@ -117,7 +117,7 @@ awards:
 
 service:
   - role: Reviewer
-    details: "NeurIPS 2026; ICML 2027; ICLR 2025, 2026, 2027; KDD 2026, 2027; WWW 2027; ACML 2026; ACM MM 2025; FMTS @ NeurIPS 2026; IEEE TPAMI; ACM Computing Surveys (CSUR); Neurocomputing; IJITDM"
+    details: "NeurIPS 2026; ICML 2027; ICLR 2025, 2026, 2027; KDD 2026; KDD 2027; KDD 2027 AI4Sciences Track; WWW 2027; ACML 2026; ACM MM 2025; FMTS @ NeurIPS 2026; IEEE TPAMI; ACM Computing Surveys (CSUR); Neurocomputing; IJITDM"
   - role: PC Member
     details: "WSDM 2027; ACM MM 2026; AAAI 2026, 2027; IJCAI 2027; PAKDD 2026, 2027; MILETS @ KDD 2026"
   - role: Tutorial Speaker
