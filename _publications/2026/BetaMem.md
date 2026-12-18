@@ -1,7 +1,7 @@
 ---
 title: "Learning to Remember a Changing World for Embodied Agents"
 date: 2026-10-19 00:00:00 +0800
-selected: true
+selected: false
 pinned: false
 pub: "Technical Report, 2026"
 
