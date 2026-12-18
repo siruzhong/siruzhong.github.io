@@ -18,5 +18,5 @@ authors:
   - Weijie Zheng
   - Haohuan Fu
 links:
-  Paper: https://arxiv.org/pdf/2609.26300
+  Paper: https://arxiv.org/abs/2609.26300
 ---

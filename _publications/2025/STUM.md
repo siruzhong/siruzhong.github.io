@@ -16,6 +16,6 @@ authors:
   - Li Liu
   - Yuxuan Liang
 links:
-  Paper: https://arxiv.org/pdf/2411.09251
+  Paper: https://arxiv.org/abs/2411.09251
   Code: https://github.com/RWLinno/STUM
 ---

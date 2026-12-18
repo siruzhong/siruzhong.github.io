@@ -18,5 +18,5 @@ authors:
 # citations: 0
 links:
   # Code: https://github.com/
-  Paper: https://arxiv.org/pdf/2601.21899
+  Paper: https://arxiv.org/abs/2601.21899
 ---

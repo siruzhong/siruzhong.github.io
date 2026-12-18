@@ -12,6 +12,6 @@ authors:
   - Qingsong Wen
   - Yuxuan Liang
 links:
-  Paper: https://arxiv.org/pdf/2609.33368
+  Paper: https://arxiv.org/abs/2609.33368
   Code: https://github.com/Autumn61q/DrafTS
 ---

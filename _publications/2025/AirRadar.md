@@ -9,12 +9,12 @@ pub:            "AAAI (AAAI Conference on Artificial Intelligence) 2025, Philade
 # pub_last: ' <span class="badge badge-pill badge-publication badge-warning">Poster</span>'
 
 authors:
-  - Qiongyan WANG
+  - Qiongyan Wang
   - Yutong Xia
   - Siru Zhong
   - Weichuang Li
   - Yuankai Wu
-  - Shi Fen Cheng
+  - Shifen Cheng
   - Junbo Zhang
   - Yu Zheng
   - Yuxuan Liang

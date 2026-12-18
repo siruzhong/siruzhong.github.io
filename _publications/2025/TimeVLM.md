@@ -11,7 +11,7 @@ pub:            "ICML (International Conference on Machine Learning) 2025, Vanco
 authors:
   - Siru Zhong
   - Weilin Ruan
-  - Min Jin
+  - Ming Jin
   - Huan Li
   - Qingsong Wen
   - Yuxuan Liang
