@@ -95,8 +95,14 @@ experience:
     dept: PCG Tech Center
     logo: /assets/images/badges/Tencent.png
     position: Software Engineer
-    role_note: "(prev. Intern, Summer 2021)"
-    date: 2022.06 - 2023.05
+    date: 2022.07 - 2023.05
+    url: https://www.tencent.com/
+  - name: Tencent Technology
+    short_name: Tencent
+    dept: PCG Tech Center
+    logo: /assets/images/badges/Tencent.png
+    position: Software Engineer Intern
+    date: 2021.06 - 2021.09
     url: https://www.tencent.com/
 
 awards:
