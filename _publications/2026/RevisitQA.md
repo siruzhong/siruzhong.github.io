@@ -19,4 +19,5 @@ authors:
 links:
   Paper: https://arxiv.org/abs/2609.30981
   Code: https://github.com/siruzhong/RevisitQA
+  Dataset: https://huggingface.co/datasets/siruzhong/RevisitQA
 ---
