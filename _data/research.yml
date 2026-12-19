@@ -32,3 +32,4 @@ modules:
       - path: _publications/2027/PREM.md
       - path: _publications/2026/TS-Memory.md
       - path: _publications/2026/RevisitQA.md
+      - path: _publications/2027/TS-CorM.md
