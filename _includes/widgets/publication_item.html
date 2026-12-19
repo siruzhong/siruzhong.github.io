@@ -37,10 +37,13 @@
         {% if item.links.Code and item.links.Code != empty %}
         <a class="publication-chip publication-code-link" target="_blank" rel="noopener" href="{{ item.links.Code }}" aria-label="Code for {{ item.title | escape }}">{% if item.links.Code contains 'github.com' %}<i class="fa-brands fa-github" aria-hidden="true"></i>{% else %}<i class="fa-solid fa-code" aria-hidden="true"></i>{% endif %}<span>Code</span></a>
         {% endif %}
+        {% if item.links.Dataset and item.links.Dataset != empty and item.links.Dataset != item.links.Code %}
+        <a class="publication-chip publication-dataset-link" target="_blank" rel="noopener" href="{{ item.links.Dataset }}" aria-label="Dataset for {{ item.title | escape }}"><i class="fa-solid fa-database" aria-hidden="true"></i><span>Dataset</span></a>
+        {% endif %}
         {% if item.links.Website and item.links.Website != empty and item.links.Website != title_resource %}
         <a class="publication-chip publication-website-link" target="_blank" rel="noopener" href="{{ item.links.Website }}" aria-label="Website for {{ item.title | escape }}"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i><span>Website</span></a>
         {% endif %}
-        {% assign resource_names = "Project|Site|Tutorial|Slides|Dataset|Demo|Video|Poster" | split: "|" %}
+        {% assign resource_names = "Project|Site|Tutorial|Slides|Demo|Video|Poster" | split: "|" %}
         {% capture resource_links %}
             {% for resource_name in resource_names %}
             {% assign resource = item.links[resource_name] %}
