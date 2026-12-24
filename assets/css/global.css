@@ -344,16 +344,17 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .research-list-entry { display: block; min-width: 0; padding: 0.56rem 0; border-bottom: 1px solid #F0F2F5; }
 .research-list-entry:first-child { padding-top: 0.25rem; }
 .research-list-entry:last-child { padding-bottom: 0; border-bottom: 0; }
-.research-list-entry .publication-item { padding: 0; }
-.research-publications { counter-reset: selected-paper; }
-.research-publications .publication-item {
+.research-publications, .publications-layout { counter-reset: paper; }
+.publications-layout { --paper-number-width: 2.2rem; }
+.research-list-entry .publication-item {
+    padding: 0;
     display: grid;
-    grid-template-columns: 1.65rem minmax(0, 1fr);
+    grid-template-columns: var(--paper-number-width, 1.65rem) minmax(0, 1fr);
     align-items: baseline;
-    counter-increment: selected-paper;
+    counter-increment: paper;
 }
-.research-publications .publication-item::before {
-    content: "[" counter(selected-paper) "]";
+.research-list-entry .publication-item::before {
+    content: "[" counter(paper) "]";
     color: var(--muted);
     font-size: var(--meta-text-size);
     font-variant-numeric: tabular-nums;
