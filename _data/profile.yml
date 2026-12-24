@@ -23,11 +23,11 @@ dblp: 359/5794
 
 bio: >-
   <p>
-    I am a Ph.D. candidate in <a href="https://dsa.hkust-gz.edu.cn/" target="_blank">Data Science and Analytics Thrust</a> at <a href="https://www.hkust-gz.edu.cn/" target="_blank">HKUST (Guangzhou)</a>, affiliated with <a href="https://www.cse.ust.hk/" target="_blank">Department of Computer Science and Engineering</a> at <a href="https://hkust.edu.hk/" target="_blank">HKUST</a>, advised by <a href="https://yuxuanliang.com/" target="_blank">Prof. Yuxuan Liang</a> and <a href="https://scholar.google.com/citations?user=-oTraZ4AAAAJ" target="_blank">Prof. James T. Kwok</a>. I am also a visiting Ph.D. student in <a href="https://www.thuhpgc.net/" target="_blank">HPGC Research Group</a> at <a href="https://www.tsinghua.edu.cn/" target="_blank">Tsinghua University</a>, hosted by <a href="https://www.thuhpgc.net/author/haohuan-fu/" target="_blank">Prof. Haohuan Fu</a>.
+    I am a Ph.D. candidate in the <a href="https://dsa.hkust-gz.edu.cn/" target="_blank">Data Science and Analytics Thrust</a> at <a href="https://www.hkust-gz.edu.cn/" target="_blank">HKUST (Guangzhou)</a>, affiliated with the <a href="https://www.cse.ust.hk/" target="_blank">Department of Computer Science and Engineering</a> at <a href="https://hkust.edu.hk/" target="_blank">HKUST</a>. My advisors are <a href="https://yuxuanliang.com/" target="_blank">Prof. Yuxuan Liang</a> and <a href="https://scholar.google.com/citations?user=-oTraZ4AAAAJ" target="_blank">Prof. James T. Kwok</a>. I am also a visiting Ph.D. student in the <a href="https://www.thuhpgc.net/" target="_blank">HPGC Research Group</a> at <a href="https://www.tsinghua.edu.cn/" target="_blank">Tsinghua University</a>, hosted by <a href="https://www.thuhpgc.net/author/haohuan-fu/" target="_blank">Prof. Haohuan Fu</a>.
   </p>
 
   <p>
-    My research focuses on machine learning for changing spatio-temporal streams, spanning time series, spatio-temporal signals, and visual streams. Beyond academia, I have worked at <a href="https://www.tencent.com/" target="_blank" rel="noopener">Tencent</a>, <a href="https://www.xpeng.com/" target="_blank" rel="noopener">XPENG</a>, <a href="https://www.huawei.com/" target="_blank" rel="noopener">Huawei</a>, the <a href="https://www.nsccsz.cn/" target="_blank" rel="noopener">National Supercomputing Center</a>, and <a class="no-break" href="https://betainf.com/" target="_blank" rel="noopener">Beta Infinity</a>.
+    I study <strong>machine learning for evolving spatio-temporal data</strong>. My work focuses on transferable representations, adaptation to distribution shifts, and long-term memory in time series forecasting, spatio-temporal modeling, and long-video understanding.
   </p>
 
 job_market: >-
@@ -122,20 +122,22 @@ awards:
   date: 2022
 
 service:
-  - role: Reviewer
-    details: "NeurIPS 2026; ICML 2027; ICLR 2025, 2026, 2027; KDD 2026; KDD 2027; KDD 2027 AI4Sciences Track; WWW 2027; ACML 2026; ACM MM 2025; FMTS @ NeurIPS 2026; IEEE TPAMI; ACM Computing Surveys (CSUR); Neurocomputing; IJITDM"
-  - role: PC Member
-    details: "WSDM 2027; ACM MM 2026; AAAI 2026, 2027; IJCAI 2027; PAKDD 2026, 2027; MILETS @ KDD 2026"
+  - role: Conference Reviewer
+    details: "NeurIPS 2026 · ICML 2027 · ICLR 2025–2027 · KDD 2026–2027 · KDD 2027 AI4Sciences Track · WWW 2027 · ACML 2026 · ACM MM 2025 · FMTS @ NeurIPS 2026"
+  - role: Journal Reviewer
+    details: "IEEE TPAMI · ACM Computing Surveys (CSUR) · Neurocomputing · IJITDM"
+  - role: Program Committee
+    details: "WSDM 2027 · ACM MM 2026 · AAAI 2026–2027 · IJCAI 2027 · PAKDD 2026–2027 · MILETS @ KDD 2026"
   - role: Tutorial Speaker
     details: >-
-      <a href="https://2026.ieeeicme.org/tutorials/#1766933793356-40725ae5-4860" target="_blank" rel="noopener noreferrer">MM4ST @ ICME 2026</a>;
-      <a href="https://aaai.org/conference/aaai/aaai-26/tutorial-and-lab-list/#th11" target="_blank" rel="noopener noreferrer">MM4TS @ AAAI 2026</a>;
+      <a href="https://2026.ieeeicme.org/tutorials/#1766933793356-40725ae5-4860" target="_blank" rel="noopener noreferrer">MM4ST @ ICME 2026</a> ·
+      <a href="https://aaai.org/conference/aaai/aaai-26/tutorial-and-lab-list/#th11" target="_blank" rel="noopener noreferrer">MM4TS @ AAAI 2026</a> ·
       <a href="https://mm4st.netlify.app/" target="_blank" rel="noopener noreferrer">MM4ST @ ACM MM 2025</a>
   - role: Web Chair
     details: >-
-      <a href="https://www.citymind.top/urgent-2027/" target="_blank" rel="noopener noreferrer">URGENT @ ICDE 2027</a>;
-      <a href="https://webst2026.netlify.app/" target="_blank" rel="noopener noreferrer">WebST @ WWW 2026</a>;
-      <a href="https://doi.org/10.1145/3701716.3717374" target="_blank" rel="noopener noreferrer">WebST @ WWW 2025</a>;
+      <a href="https://www.citymind.top/urgent-2027/" target="_blank" rel="noopener noreferrer">URGENT @ ICDE 2027</a> ·
+      <a href="https://webst2026.netlify.app/" target="_blank" rel="noopener noreferrer">WebST @ WWW 2026</a> ·
+      <a href="https://doi.org/10.1145/3701716.3717374" target="_blank" rel="noopener noreferrer">WebST @ WWW 2025</a> ·
       <a href="https://urbcomp25.netlify.app/" target="_blank" rel="noopener noreferrer">UrbComp @ KDD 2025</a>
 
 teaching:

@@ -7,6 +7,9 @@ pub:            "KDD (ACM SIGKDD Conference on Knowledge Discovery and Data Mini
 # pub_pre:        "Submitted to "
 # pub_post: "Preprint, 2026"
 pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Oral</span>'
+award_rate:
+  value: "~4%"
+  title: "Estimated from the KDD 2026 program: about 130 oral presentations out of 3,252 Research Track Cycle 2 submissions."
 
 authors:
   - Sisuo Lyu*

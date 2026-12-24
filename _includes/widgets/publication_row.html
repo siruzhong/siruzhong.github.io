@@ -14,5 +14,5 @@
     {%- assign row_is_first = true -%}
 {%- endif -%}
 <li class="research-list-entry" data-refereed="{{ row_is_refereed }}" data-first-author="{{ row_is_first }}">
-    {% include widgets/publication_item.html item=include.item heading_level=include.heading_level hide_links=include.hide_links hide_media=include.hide_media short_author_names=true %}
+    {% include widgets/publication_item.html item=include.item heading_level=include.heading_level hide_links=include.hide_links hide_media=include.hide_media %}
 </li>

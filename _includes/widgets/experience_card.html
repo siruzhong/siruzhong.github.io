@@ -30,12 +30,15 @@
                 </ul>
             </section>
             <section class="activity-section resume-section" aria-labelledby="service">
-                <h2 class="section-subheading section-heading" id="service">Service</h2>
+                <h2 class="section-subheading section-heading" id="service">Academic Service</h2>
                 <dl class="service-list">
                     {% for item in site.data.profile.service %}
                     <div class="service-entry">
                         <dt>{{ item.role }}</dt>
-                        <dd>{{ item.details }}</dd>
+                        <dd>
+                            {% assign details = item.details | split: " · " %}
+                            {% for detail in details %}<span>{{ detail }}{% unless forloop.last %} ·{% endunless %}</span> {% endfor %}
+                        </dd>
                     </div>
                     {% endfor %}
                 </dl>
