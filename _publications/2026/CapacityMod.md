@@ -3,7 +3,7 @@ title: "Towards Robust Time Series Learning via Capacity-Centric Modulation"
 date: 2026-09-30 00:00:00 +0800
 selected: true
 pinned: true
-pub: "AIJ Under Review"
+pub: "Artificial Intelligence (AIJ), Under Review"
 
 authors:
   - Siru Zhong

@@ -125,7 +125,7 @@ service:
   - role: Conference Reviewer
     details: "NeurIPS 2026 · ICML 2027 · ICLR 2025–2027 · KDD 2026–2027 · KDD 2027 AI4Sciences Track · WWW 2027 · ACML 2026 · ACM MM 2025 · FMTS @ NeurIPS 2026"
   - role: Journal Reviewer
-    details: "IEEE TPAMI · ACM Computing Surveys (CSUR) · Neurocomputing · IJITDM"
+    details: "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) · ACM Computing Surveys (CSUR) · Neurocomputing · International Journal of Information Technology and Decision Making (IJITDM)"
   - role: Program Committee
     details: "WSDM 2027 · ACM MM 2026 · AAAI 2026–2027 · IJCAI 2027 · PAKDD 2026–2027 · MILETS @ KDD 2026"
   - role: Tutorial Speaker

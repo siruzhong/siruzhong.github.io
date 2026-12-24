@@ -5,7 +5,7 @@ selected: true
 pinned: false
 # pub:            ""
 # pub_pre:        "Submitted to "
-pub_post: "TPAMI Under Review"
+pub_post: "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), Under Review"
 # pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
 
 authors:

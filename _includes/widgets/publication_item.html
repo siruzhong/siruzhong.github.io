@@ -14,7 +14,9 @@
         {% assign venue_parts = venue_source | split: " (" %}
         {% assign distinction = item.pub_last | strip_html | strip %}
         <p class="publication-venue">
-            {% if venue_parts.size > 1 %}
+            {% if venue_source contains "Under Review" %}
+            <i>{{ venue_source | escape }}</i>
+            {% elsif venue_parts.size > 1 %}
             {% assign venue_short = venue_parts | first %}
             {% assign venue_full = venue_parts | last | split: ")" | first %}
             {% assign venue_suffix = venue_source | split: ")" | last | strip %}
