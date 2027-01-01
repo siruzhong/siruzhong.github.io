@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="13 7 1791.5 314" shape-rendering="geometricPrecision">
+  <title>Beta Infinity</title>
+  <defs>
+    <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="120" x2="273">
+      <stop stop-color="#19ddf5"/>
+      <stop offset="1" stop-color="#3566ff"/>
+    </linearGradient>
+    <linearGradient id="violet" gradientUnits="userSpaceOnUse" x1="0" y1="180" x2="0" y2="321">
+      <stop stop-color="#273efc"/>
+      <stop offset="1" stop-color="#7549fe"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M74.7 10.3 137.6 7.2 172.4 109.8A25 25 0 0 0 219.9 109.8L254.6 7.2 317.6 10.3 246.6 130.5A58.4 58.4 0 0 1 145.7 130.5Z"/>
+  <g fill="url(#violet)">
+    <path id="arm" d="M13 162.8H126.1A58.4 58.4 0 0 1 177.2 249.4L137.5 320.6 75 317.4 145.5 237.6C160.6 220.5 146.8 192.1 121.7 196.7L16 217.4Z"/>
+    <use xlink:href="#arm" transform="translate(392.2 0) scale(-1 1)"/>
+  </g>
+  <!-- Letter outlines follow the spacing of the English horizontal wordmark. -->
+  <g fill="#000" fill-rule="evenodd">
+    <path d="M506 64.5H567.9A52.2 52.2 0 0 1 605.6 152.9A55.5 55.5 0 0 1 580.4 257.6H506ZM528.2 86.7V146.7H567.9A30 30 0 0 0 567.9 86.7ZM528.2 168.9V235.4H580.4A33.25 33.25 0 0 0 580.4 168.9Z"/>
+    <path d="M784.1 197.5H671.4A46 46 0 0 0 753.8 216.4H779.1A68.1 68.1 0 1 1 784.1 197.5ZM672 178.4H761.2A46 46 0 0 0 672 178.4Z"/>
+    <path d="M825.8 86.7H848V131H876.4V153.2H848V257.6H825.8V153.2H797.3V131H825.8Z"/>
+    <path d="M996.7 121.5H1018.8V257.6H996.7V240.7A65 68.1 0 1 1 996.7 138.4ZM996.7 189.55A42.8 45.9 0 1 0 911.1 189.55 42.8 45.9 0 1 0 996.7 189.55Z"/>
+    <path d="M1145.5 64.5H1167.7V257.6H1145.5Z"/>
+    <path id="n" d="M1180.3 257.6V175.3A53.8 53.8 0 0 1 1287.9 175.3V257.6H1265.7V175.3A31.6 31.6 0 0 0 1202.5 175.3V257.6Z"/>
+    <path d="M1300.5 257.6V97.8A33.3 33.3 0 0 1 1333.8 64.5H1395.6V86.7H1333.8A11.1 11.1 0 0 0 1322.7 97.8V131H1443V257.6H1420.8V153.2H1322.7V257.6Z"/>
+    <circle cx="1430.4" cy="97.8" r="14.25"/>
+    <use xlink:href="#n" x="275.4"/>
+    <circle cx="1587.1" cy="97.8" r="14.25"/>
+    <path d="M1576 131H1598.2V257.6H1576Z"/>
+    <path d="M1639.3 86.7H1661.5V131H1704.2L1742.2 227.5 1780.3 131H1804.2L1728.8 320.9H1704.9L1730.3 257.6 1689.2 153.2H1661.5V257.6H1639.3V153.2H1610.8V131H1639.3Z"/>
+  </g>
+</svg>

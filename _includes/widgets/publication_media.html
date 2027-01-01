@@ -1,0 +1,14 @@
+{% capture media_links %}
+    {% for coverage_link in include.links %}
+        {% if coverage_link[1] contains 'https://mp.weixin.qq.com/' %}
+            <a class="publication-resource-link" href="{{ coverage_link[1] | escape }}" target="_blank" rel="noopener">{{ coverage_link[0] | escape }}</a>
+        {% endif %}
+    {% endfor %}
+{% endcapture %}
+{% assign media_links = media_links | strip %}
+{% if media_links != empty %}
+<details class="publication-media-group">
+    <summary class="publication-resource-link publication-media-toggle">[Media]</summary>
+    <div class="publication-media-list">{{ media_links }}</div>
+</details>
+{% endif %}

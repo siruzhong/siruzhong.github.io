@@ -1,0 +1,12 @@
+baseurl: ''
+url: https://siruzhong.github.io
+title: Siru Zhong
+description: >-
+  Siru Zhong, Ph.D. candidate at HKUST (Guangzhou), studies how models learn from
+  imperfect spatio-temporal streams for forecasting, video understanding, and robot control.
+markdown: kramdown
+future: true
+plugins:
+- jekyll-email-protect
+collections:
+- publications

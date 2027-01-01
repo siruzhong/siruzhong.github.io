@@ -1,0 +1,59 @@
+{% assign item = include.item %}
+{% assign publication_heading = include.heading_level | default: "h3" %}
+<article class="publication-item">
+    <div class="publication-content">
+        <{{ publication_heading }} class="publication-title">
+            {% assign title_resource = item.links.Paper | default: item.links.Project | default: item.links.Site | default: item.links.Website | default: item.links.Code %}
+            {% if title_resource %}
+            <a href="{{ title_resource }}" target="_blank" rel="noopener">{{ item.title }}</a>
+            {% else %}{{ item.title }}{% endif %}
+        </{{ publication_heading }}>
+        {% include widgets/publication_authors.html authors=item.authors %}
+        <div class="publication-meta">
+        {% assign venue_source = item.pub | default: item.pub_post %}
+        {% assign venue_parts = venue_source | split: " (" %}
+        {% assign distinction = item.pub_last | strip_html | strip %}
+        <p class="publication-venue">
+            {% if venue_source contains "Under Review" %}
+            <i>{{ venue_source | escape }}</i>
+            {% elsif venue_parts.size > 1 %}
+            {% assign venue_short = venue_parts | first %}
+            {% assign venue_full = venue_parts | last | split: ")" | first %}
+            {% assign venue_suffix = venue_source | split: ")" | last | strip %}
+            {% assign venue_year = venue_suffix | split: "," | first | strip %}
+            {% assign is_journal_venue = false %}
+            {% if venue_full contains "Transactions" or venue_full contains "Journal" or venue_full contains "Surveys" or venue_short == "AIJ" %}
+            {% assign is_journal_venue = true %}
+            {% endif %}
+            <i class="venue-citation" title="{{ venue_source | escape }}">{% unless is_journal_venue %}In {% endunless %}{{ venue_full | escape }} ({{ venue_short | escape }}),&nbsp;<span>{{ venue_year }}</span></i>
+            {% elsif venue_source %}
+            <i>{{ venue_source | escape }}</i>
+            {% endif %}
+            {% if distinction == "Spotlight" or distinction == "Oral" %}
+            <strong class="venue-distinction"{% if item.award_rate.title %} title="{{ item.award_rate.title | escape }}"{% endif %}>({{ distinction }}{% if item.award_rate.value %}, top {{ item.award_rate.value | escape }}{% endif %})</strong>
+            {% elsif distinction != empty %}
+            ({{ distinction | escape }})
+            {% endif %}
+            {% unless include.hide_links %}
+            {% if item.venue_extra %} · {{ item.venue_extra }}{% endif %}
+            {% if item.pub and item.pub_post %} {{ item.pub_post }}{% endif %}
+            {% if item.citations %} · {{ item.citations }} citations{% endif %}
+            {% if item.attendees %} · {{ item.attendees }} attendees{% endif %}
+            {% endunless %}
+        </p>
+        {% assign resource_names = "Code|Project|Dataset|Website|Site|Tutorial|Slides|Demo|Video|Poster" | split: "|" %}
+        {% for resource_name in resource_names %}
+            {% if include.hide_links and resource_name != "Code" %}{% break %}{% endif %}
+            {% assign resource = item.links[resource_name] %}
+            {% if resource_name == "Dataset" and resource == item.links.Code %}{% continue %}{% endif %}
+            {% if resource and resource != empty and resource != title_resource %}
+            <a class="publication-resource-link" target="_blank" rel="noopener" href="{{ resource | escape }}" aria-label="{{ resource_name }} for {{ item.title | escape }}">[{{ resource_name }}]</a>
+            {% endif %}
+        {% endfor %}
+        {% unless include.hide_links %}
+        {% if item.note %}<p class="publication-note-line">{{ item.note }}</p>{% endif %}
+        {% endunless %}
+        {% unless include.hide_media %}{% include widgets/publication_media.html links=item.links %}{% endunless %}
+        </div>
+    </div>
+</article>

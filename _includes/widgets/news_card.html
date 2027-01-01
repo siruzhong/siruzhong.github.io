@@ -1,0 +1,22 @@
+{% assign news_items = site.data.news | sort: "date" | reverse %}
+
+<section class="news-card open-section" aria-labelledby="news-title">
+    <h2 class="news-card-header section-heading" id="news-title">News</h2>
+    <div class="news-card-body">
+        <ul class="news-list news-recent">
+        {% for item in news_items limit:5 %}
+            {% include widgets/news_item.html item=item %}
+        {% endfor %}
+        </ul>
+        {% if news_items.size > 5 %}
+        <details class="news-archive">
+            <summary>Earlier news</summary>
+            <ul class="news-list">
+            {% for item in news_items offset:5 %}
+                {% include widgets/news_item.html item=item %}
+            {% endfor %}
+            </ul>
+        </details>
+        {% endif %}
+    </div>
+</section>

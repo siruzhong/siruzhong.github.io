@@ -1,0 +1,24 @@
+# The overview illustrates the questions independently of the paper order.
+topics:
+  - id: representation
+    label: Limited & Heterogeneous Data
+    question: What transfers across domains?
+    description: Three records of different lengths show cycles, step changes, and irregular bursts.
+
+  - id: adaptation
+    label: Noisy & Changing Data
+    question: Is it noise or a lasting change?
+    description: A brief spike returns to baseline. A later shift raises the baseline for the rest of the series.
+
+  - id: memory
+    label: Sparse & Incomplete Observations
+    question: What happens between samples?
+    description: Two signals agree at every sampled point, but one contains an extra event between samples.
+
+publications:
+  - _publications/2025/FactoST.md
+  - _publications/2025/TimeVLM.md
+  - _publications/2026/DropoutTS.md
+  - _publications/2027/DPRNet.md
+  - _publications/2026/TS-Memory.md
+  - _publications/2027/PREM.md

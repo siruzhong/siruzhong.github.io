@@ -1,0 +1,51 @@
+<figure class="research-directions" aria-label="Research questions">
+    {% for topic in site.data.research.topics %}
+    <div class="research-direction">
+        <span class="direction-label">{{ topic.label | escape }}</span>
+        <svg class="direction-plot" viewBox="-6 48 548 234" fill="none" role="img" aria-label="{{ topic.description | escape }}" focusable="false">
+            {% case topic.id %}
+            {% when "representation" %}
+            <path d="M2 123H526 M2 193H526 M2 263H526" fill="none" stroke="#C9D6E1" stroke-width="2"/>
+            <g>
+              <path d="M2 94 C23.8 60 45.7 60 67.5 94 S111.2 128 133 94 S176.7 60 198.5 94 S242.2 128 264 94 S307.7 60 329.5 94 S373.2 128 395 94 S438.7 60 460.5 94 S504.2 128 526 94 V123 H2Z" fill="#E8EFF5"/>
+              <path d="M2 94 C23.8 60 45.7 60 67.5 94 S111.2 128 133 94 S176.7 60 198.5 94 S242.2 128 264 94 S307.7 60 329.5 94 S373.2 128 395 94 S438.7 60 460.5 94 S504.2 128 526 94" fill="none" stroke="currentColor" stroke-width="4.8" stroke-linecap="round"/>
+            </g>
+            <g>
+              <path d="M2 182H86" stroke="#A6B8CB" stroke-width="3" stroke-dasharray="6 7"/>
+              <path d="M93 182H155V157H213V137H327V175H409V151H468V164H526V193H93Z" fill="#E8EFF5"/>
+              <path d="M93 182H155V157H213V137H327V175H409V151H468V164H526" stroke="currentColor" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+            </g>
+            <g>
+              <path d="M2 253H169" stroke="#A6B8CB" stroke-width="3" stroke-dasharray="6 7"/>
+              <path d="M179 253L202 253L210 249L219 221L224 248L231 237L238 251L254 253H308L318 249L324 227L328 241L336 207L342 250L348 232L353 245L360 218L367 248L379 253H421L430 250L435 235L440 252L451 253H473L480 249L486 215L493 244L499 232L504 251L514 253H526V263H179Z" fill="#E8EFF5"/>
+              <path d="M179 253L202 253L210 249L219 221L224 248L231 237L238 251L254 253H308L318 249L324 227L328 241L336 207L342 250L348 232L353 245L360 218L367 248L379 253H421L430 250L435 235L440 252L451 253H473L480 249L486 215L493 244L499 232L504 251L514 253H526" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5" fill="none"/>
+            </g>
+            {% when "adaptation" %}
+            <text x="109" y="91" text-anchor="middle" fill="#AD3540">Noise</text>
+            <text x="391" y="91" text-anchor="middle">Distribution shift</text>
+            <path d="M8 239H516" fill="none" stroke="#BDCEDC" stroke-width="2"/>
+            <path d="M9 213H258 M269 143H513" stroke="#95ABC0" stroke-width="3" fill="none" stroke-dasharray="7 6"/>
+            <path d="M266 103V268" stroke="#A1B2C5" stroke-width="2.5" stroke-dasharray="6 6" fill="none"/>
+            <path d="M9 208 L19 219 L28 204 L43 227 L55 209 L67 222 L77 200 L85 218 L99 214 M123 216 L135 228 L145 202 L158 219 L168 206 L176 232 L188 212 L202 222 L212 197 L223 211 L234 201 L245 223 L257 210 L268 150 L277 130 L289 155 L300 142 L310 151 L323 122 L336 144 L348 133 L357 151 L366 145 L378 158 L393 131 L407 146 L420 138 L428 158 L441 143 L453 127 L464 151 L476 139 L487 147 L498 131 L511 148" stroke="currentColor" stroke-width="4.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="M99 214L110 115L123 216" fill="none" stroke="#AD3540" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round"/>
+            <circle cx="110" cy="115" r="6" fill="#AD3540"/>
+            <path class="plot-leader" d="M305 95L268 116" stroke="#687F96" stroke-width="2.6"/>
+            <text x="134" y="266" text-anchor="middle">Training</text>
+            <text x="390" y="266" text-anchor="middle">Test (OOD)</text>
+            {% when "memory" %}
+            <path d="M6 135H534 M6 247H534" stroke="#C5D2DF" stroke-width="2" fill="none"/>
+            <path d="M10 135 C65 135 65 78 114 78 S163 135 218 135 H530 M10 247 C65 247 65 190 114 190 S163 247 218 247 H322 M426 247H530" stroke="currentColor" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+            <path d="M322 247 C347 247 351 192 374 192 S401 247 426 247" stroke="#AD3540" fill="none" stroke-width="4.8" stroke-linecap="round" stroke-dasharray="7 8"/>
+            <text x="374" y="91" text-anchor="middle">Sampled points</text>
+            <path class="plot-leader" d="M344 99L324 122 M404 99L424 122" fill="none" stroke="#68819B" stroke-width="2.5"/>
+            <text x="374" y="177" text-anchor="middle" fill="#AD3540">Missed event</text>
+            <g stroke="#FFFFFF" fill="currentColor" stroke-width="2.4">
+              <circle cx="10" cy="135" r="8"/><circle cx="114" cy="78" r="8"/><circle cx="218" cy="135" r="8"/><circle cx="322" cy="135" r="8"/><circle cx="426" cy="135" r="8"/><circle cx="530" cy="135" r="8"/>
+              <circle cx="10" cy="247" r="8"/><circle cx="114" cy="190" r="8"/><circle cx="218" cy="247" r="8"/><circle cx="322" cy="247" r="8"/><circle cx="426" cy="247" r="8"/><circle cx="530" cy="247" r="8"/>
+            </g>
+            {% endcase %}
+        </svg>
+        <span class="direction-question">{{ topic.question | escape }}</span>
+    </div>
+    {% endfor %}
+</figure>
